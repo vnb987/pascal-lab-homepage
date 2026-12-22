@@ -2,7 +2,7 @@
   "professor": {
     "name": { "en": "Sangpyo Kim", "ko": "김상표" },
     "title": { "en": "Assistant Professor", "ko": "조교수" },
-    "photo": null,
+    "photo": "/images/members/sangpyo-kim.jpg",
     "links": [
       { "label": { "en": "Personal website", "ko": "개인 홈페이지" }, "url": "https://vnb987.github.io/homepage/" },
       { "label": { "en": "Google Scholar", "ko": "Google Scholar" }, "url": "https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" },
