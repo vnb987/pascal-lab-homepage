@@ -1,0 +1,28 @@
+{
+  "name": "Pascal",
+  "fullName": {
+    "en": "Parallel and Scalable Computer Architecture Lab",
+    "ko": "병렬 및 확장형 컴퓨터 구조 연구실"
+  },
+  "affiliation": {
+    "school": { "en": "University of Seoul", "ko": "서울시립대학교" },
+    "college": { "en": "College of Artificial Intelligence", "ko": "인공지능융합대학" },
+    "department": { "en": "School of Computer Science", "ko": "컴퓨터과학부" },
+    "schoolUrl": "https://uos.ac.kr/eng/",
+    "collegeUrl": "https://uos.ac.kr/eng/web/contents/UOS_Academics_01_10",
+    "departmentUrl": "https://uos.ac.kr/eng/web/contents/UOS_Academics_01_03_06"
+  },
+  "office": {
+    "en": "Room 222, Information & Technology Building",
+    "ko": "정보기술관 222호"
+  },
+  "address": {
+    "en": "Room 222, Information & Technology Building, University of Seoul, 163 Seoulsiripdae-ro, Dongdaemun-gu, Seoul 02504",
+    "ko": "서울시 동대문구 서울시립대로 163, 서울시립대학교 정보기술관 222호 (02504)"
+  },
+  "email": "vnb987@gmail.com",
+  "intro": {
+    "en": "We design computer architectures and GPU software that make demanding computation practical. Much of our work speeds up cryptography that keeps data private even while it is being processed.",
+    "ko": "무거운 연산을 실제로 쓸 수 있을 만큼 빠르게 만드는 컴퓨터 구조와 GPU 소프트웨어를 연구합니다. 특히 데이터를 암호화한 채로 처리하는 암호 기술을 가속하는 데 집중합니다."
+  }
+}

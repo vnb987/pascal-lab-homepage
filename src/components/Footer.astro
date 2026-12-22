@@ -1,0 +1,14 @@
+---
+import Lockup from './Lockup.astro';
+import T from './T.astro';
+import site from '../data/site.json';
+---
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div class="foot-brand"><Lockup /></div>
+    <p class="foot-info">
+      <T t={site.address} /><br />
+      <a class="ul" href={`mailto:${site.email}`}>{site.email}</a>
+    </p>
+  </div>
+</footer>

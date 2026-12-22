@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import PageHero from '../components/PageHero.astro';
+import Paper from '../components/Paper.astro';
+import Arrow from '../components/Arrow.astro';
+import pubs from '../data/publications.json';
+import members from '../data/members.json';
+const years = [...new Set(pubs.map((p) => p.year))].sort((a, b) => b - a);
+const scholar = members.professor.links.find((l) => l.url.includes('scholar.google'));
+---
+<Base title="Publications">
+  <PageHero en="Publications" ko="논문"
+    leadEn={`${pubs.length} papers in computer architecture, GPU acceleration and homomorphic encryption. Lab members' names are in bold.`}
+    leadKo={`컴퓨터 구조, GPU 가속, 동형암호 분야 논문 ${pubs.length}편입니다. 연구실 구성원 이름은 굵게 표시했습니다.`}>
+    {scholar && <p style="margin-top: 20px"><a class="cta" href={scholar.url}>Google Scholar<Arrow /></a></p>}
+  </PageHero>
+  {years.map((y) => (
+    <section class="wrap">
+      <div class="sec year">
+        <h2>{y}</h2>
+        <div class="sec-body">{pubs.filter((p) => p.year === y).map((p) => <Paper p={p} />)}</div>
+      </div>
+    </section>
+  ))}
+  <div class="end-space" />
+</Base>

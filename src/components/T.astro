@@ -1,0 +1,11 @@
+---
+// Bilingual text. Both languages are in the page; CSS shows the one picked in the header.
+import { rich, type L10n } from '../lib/util';
+interface Props { t?: L10n; en?: string; ko?: string; md?: boolean }
+const { t, md = false } = Astro.props;
+const en = t?.en ?? Astro.props.en ?? '';
+const ko = t?.ko ?? Astro.props.ko ?? '';
+---
+{md
+  ? <><span class="e" lang="en" set:html={rich(en, 'en')} /><span class="k" lang="ko" set:html={rich(ko, 'ko')} /></>
+  : <><span class="e" lang="en">{en}</span><span class="k" lang="ko">{ko}</span></>}

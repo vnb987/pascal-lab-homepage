@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import Section from '../components/Section.astro';
+import Paper from '../components/Paper.astro';
+import Arrow from '../components/Arrow.astro';
+import site from '../data/site.json';
+import pubs from '../data/publications.json';
+import news from '../data/news.json';
+import { url } from '../lib/util';
+const a = site.affiliation;
+const selected = pubs.filter((p) => p.selected).sort((x, y) => Number(x.selected) - Number(y.selected));
+const rest = pubs.length - selected.length;
+---
+<Base>
+  <div class="wrap">
+    <div class="home-hero">
+      <p class="aff"><T en={`${a.department.en}, ${a.college.en}, ${a.school.en}`} ko={`${a.school.ko} ${a.college.ko} ${a.department.ko}`} /></p>
+      <h1><T t={site.fullName} /></h1>
+      <p class="intro"><T t={site.intro} /></p>
+      <a class="cta" href={url('/research/')}><T en="Our research areas" ko="연구 분야 보기" /><Arrow /></a>
+    </div>
+    <a class="banner" href={url('/join/')}>
+      <b><T en="Open positions for students" ko="학부연구생·대학원생 모집" /></b>
+      <span><T en="How to apply" ko="지원 방법 보기" /><Arrow /></span>
+    </a>
+  </div>
+
+  <Section id="papers" en="Selected publications" ko="대표 논문" first>
+    <div class="grid">{selected.map((p) => <Paper p={p} figure />)}</div>
+    <a class="more" href={url('/publications/')}><T en={`${rest} more publications`} ko={`논문 ${rest}편 더 보기`} /><Arrow /></a>
+  </Section>
+
+  <Section id="news" en="News" ko="소식">
+    <div class="news">
+      {news.map((n) => <div class="news-item"><time>{n.date}</time><p><T en={n.en} ko={n.ko} md /></p></div>)}
+    </div>
+  </Section>
+  <div class="end-space" />
+</Base>

@@ -1,0 +1,128 @@
+[
+  {
+    "year": 2026,
+    "venue": "HPCA 2026",
+    "title": "IVE: An Accelerator for Single-Server Private Information Retrieval Using Versatile Processing Elements",
+    "authors": "Sangpyo Kim, Hyesung Ji, Jongmin Kim, Wonseok Choi, Jaiyoung Park, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/hpca68181.2026.11408461",
+    "selected": 1,
+    "figure": null
+  },
+  {
+    "year": 2026,
+    "venue": "IEEE Micro 2026",
+    "title": "A Five-Year Journey to Accelerate Homomorphic Encryption with GPUs, Demonstrated by Sub-25ms CNN Inference",
+    "authors": "Wonseok Choi*, Sangpyo Kim*, Hyesung Ji, Jung Ho Ahn (*co-first authors)",
+    "url": null,
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2025,
+    "venue": "Computer 2025",
+    "title": "Unlocking Private Computation at Scale: The Acceleration of Homomorphic Encryption",
+    "authors": "Jaiyoung Park, Sangpyo Kim, Jongmin Kim, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/mc.2025.3613184",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2025,
+    "venue": "HPCA 2025",
+    "title": "Anaheim: Architecture and Algorithms for Processing Fully Homomorphic Encryption in Memory",
+    "authors": "Jongmin Kim, Sungmin Yun, Hyesung Ji, Wonseok Choi, Sangpyo Kim, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/hpca61900.2025.00089",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2025,
+    "venue": "arXiv 2025",
+    "title": "The New LLM Bottleneck: A Systems Perspective on Latent Attention and Mixture-of-Experts",
+    "authors": "Sungmin Yun, Seonyong Park, Hwayong Nam, Younjoo Lee, Gunjun Lee, Kwanhee Kyung, Sangpyo Kim, Nam Sung Kim, Jongmin Kim, Hyungyo Kim, Juhwan Cho, Seungmin Baek, Jung Ho Ahn",
+    "url": "https://arxiv.org/abs/2507.15465v1",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2024,
+    "venue": "SEED 2024",
+    "title": "CiFHER: A Chiplet-Based FHE Accelerator with a Resizable Structure",
+    "authors": "Sangpyo Kim, Jongmin Kim, Jaeyoung Choi, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/seed61283.2024.00022",
+    "selected": 2,
+    "figure": null
+  },
+  {
+    "year": 2024,
+    "venue": "IEEE CAL 2024",
+    "title": "Accelerating Programmable Bootstrapping Targeting Contemporary GPU Microarchitecture",
+    "authors": "Hyesung Ji, Sangpyo Kim, Jaewan Choi, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/lca.2024.3418448",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2024,
+    "venue": "IEEE Access 2024",
+    "title": "HyPHEN: A Hybrid Packing Method and Its Optimizations for Homomorphic Encryption-Based Neural Networks",
+    "authors": "Donghwan Kim, Jaiyoung Park, Jongmin Kim, Sangpyo Kim, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/access.2023.3348170",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2023,
+    "venue": "ISCA 2023",
+    "title": "SHARP: A Short-Word Hierarchical Accelerator for Robust and Practical Fully Homomorphic Encryption",
+    "authors": "Jongmin Kim, Sangpyo Kim, Jaewan Choi, Jaiyoung Park, Donghwan Kim, Jung Ho Ahn",
+    "url": "https://doi.org/10.1145/3579371.3589053",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2022,
+    "venue": "ISCA 2022",
+    "title": "BTS: An Accelerator for Bootstrappable Fully Homomorphic Encryption",
+    "authors": "Sangpyo Kim, Jongmin Kim, Michael Jaemin Kim, Wonkyung Jung, John Kim, Minsoo Rhu, Jung Ho Ahn",
+    "url": "https://doi.org/10.1145/3470496.3527415",
+    "selected": 3,
+    "figure": null
+  },
+  {
+    "year": 2022,
+    "venue": "MICRO 2022",
+    "title": "ARK: Fully Homomorphic Encryption Accelerator with Runtime Data Generation and Inter-Operation Key Reuse",
+    "authors": "Jongmin Kim, Gwangho Lee, Sangpyo Kim, Gina Sohn, John Kim, Minsoo Rhu, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/micro56248.2022.00086",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2021,
+    "venue": "TCHES 2021",
+    "title": "Over 100x Faster Bootstrapping in Fully Homomorphic Encryption through Memory-centric Optimization with GPUs",
+    "authors": "Wonkyung Jung, Sangpyo Kim, Jung Ho Ahn, Jung Hee Cheon, Younho Lee",
+    "url": "https://doi.org/10.46586/tches.v2021.i4.114-148",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2021,
+    "venue": "IEEE Access 2021",
+    "title": "Accelerating Fully Homomorphic Encryption Through Architecture-Centric Analysis and Optimization",
+    "authors": "Wonkyung Jung, Eojin Lee, Sangpyo Kim, Jongmin Kim, Namhoon Kim, Keewoo Lee, Chohong Min, Jung Hee Cheon, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/access.2021.3096189",
+    "selected": false,
+    "figure": null
+  },
+  {
+    "year": 2020,
+    "venue": "IISWC 2020",
+    "title": "Accelerating Number Theoretic Transformations for Bootstrappable Homomorphic Encryption on GPUs",
+    "authors": "Sangpyo Kim, Wonkyung Jung, Jaiyoung Park, Jung Ho Ahn",
+    "url": "https://doi.org/10.1109/iiswc50251.2020.00033",
+    "selected": 4,
+    "figure": null
+  }
+]

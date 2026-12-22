@@ -1,0 +1,12 @@
+---
+import T from './T.astro';
+interface Props { en: string; ko: string; leadEn: string; leadKo: string }
+const { en, ko, leadEn, leadKo } = Astro.props;
+---
+<div class="wrap">
+  <div class="page-hero">
+    <h1><T en={en} ko={ko} /></h1>
+    <p class="lead"><T en={leadEn} ko={leadKo} /></p>
+    <slot />
+  </div>
+</div>

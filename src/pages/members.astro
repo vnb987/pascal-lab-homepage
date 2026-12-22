@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import Section from '../components/Section.astro';
+import PageHero from '../components/PageHero.astro';
+import Arrow from '../components/Arrow.astro';
+import members from '../data/members.json';
+import site from '../data/site.json';
+import { url } from '../lib/util';
+const p = members.professor;
+const a = site.affiliation;
+type Student = { name: { en: string; ko: string }; role: { en: string; ko: string }; photo?: string | null; email?: string };
+const students = members.students as Student[];
+---
+<Base title="Members">
+  <PageHero en="Members" ko="구성원" leadEn="The people of Pascal." leadKo="Pascal 연구실의 구성원을 소개합니다." />
+
+  <Section id="professor" en="Professor" ko="교수">
+    <div class="prof">
+      <div class="prof-top">
+        {p.photo && <img class="prof-photo" src={url(p.photo)} alt={p.name.en} />}
+        <div class="prof-id">
+          <p class="name"><T en={`${p.name.en} (${p.name.ko})`} ko={`${p.name.ko} (${p.name.en})`} /></p>
+          <p><T t={p.title} /></p>
+          <p>
+            <a class="ul" href={a.departmentUrl}><T t={a.department} /></a>,
+            <a class="ul" href={a.collegeUrl}><T t={a.college} /></a>,
+            <T t={a.school} />
+          </p>
+          <p><a class="ul" href={`mailto:${site.email}`}>{site.email}</a></p>
+          <p><T t={site.office} /></p>
+          <p class="prof-links">{p.links.map((l) => <a class="ul" href={l.url}><T t={l.label} /></a>)}</p>
+        </div>
+      </div>
+      <p class="prof-bio"><T t={p.bio} md /></p>
+      <div class="grid3">
+        <div><h3 class="h"><T en="Research interests" ko="연구 관심사" /></h3><ul class="list">{p.interests.map((x) => <li><T t={x} /></li>)}</ul></div>
+        <div><h3 class="h"><T en="Academic services" ko="학술 활동" /></h3><ul class="list">{p.services.map((x) => <li><T t={x} /></li>)}</ul></div>
+        <div><h3 class="h"><T en="Honors and awards" ko="수상" /></h3><ul class="list">{p.awards.map((x) => <li><T t={x} /></li>)}</ul></div>
+      </div>
+      <div>
+        <h3 class="h"><T en="Experience and education" ko="경력 및 학력" /></h3>
+        <div class="rows">{p.career.map((c) => <p class="row"><span class="when">{c.period}</span><span class="what"><T en={c.en} ko={c.ko} /></span></p>)}</div>
+      </div>
+    </div>
+  </Section>
+
+  <Section id="students" en="Students" ko="학생">
+    {students.length === 0 ? (
+      <div class="box">
+        <p style="font-size: 19px; line-height: 1.6"><T en={`Pascal is recruiting its first undergraduate and graduate students.`} ko="Pascal은 첫 학부연구생과 대학원생을 모집하고 있습니다." /></p>
+        <p style="margin-top: 16px"><a class="cta" href={url('/join/')}><T en="See open positions" ko="모집 안내 보기" /><Arrow /></a></p>
+      </div>
+    ) : (
+      <div class="students">
+        {students.map((s) => (
+          <div class="student">
+            {s.photo && <img src={url(s.photo)} alt={s.name.en} loading="lazy" />}
+            <h3 style="font-size: 17px; font-weight: 600"><T t={s.name} /></h3>
+            <p class="muted"><T t={s.role} /></p>
+            {s.email && <p><a class="ul" href={`mailto:${s.email}`}>{s.email}</a></p>}
+          </div>
+        ))}
+      </div>
+    )}
+  </Section>
+  <div class="end-space" />
+</Base>

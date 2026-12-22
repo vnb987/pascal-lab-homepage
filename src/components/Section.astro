@@ -1,0 +1,12 @@
+---
+// Two-column section: heading on the left, content on the right.
+import T from './T.astro';
+interface Props { id?: string; en: string; ko: string; first?: boolean }
+const { id, en, ko, first = false } = Astro.props;
+---
+<section id={id} class="wrap">
+  <div class:list={['sec', { first }]}>
+    <h2><T en={en} ko={ko} /></h2>
+    <div class="sec-body"><slot /></div>
+  </div>
+</section>

@@ -1,0 +1,73 @@
+---
+import '@fontsource/ibm-plex-sans-kr/400.css';
+import '@fontsource/ibm-plex-sans-kr/500.css';
+import '@fontsource/ibm-plex-sans-kr/600.css';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import site from '../data/site.json';
+import { url } from '../lib/util';
+interface Props { title?: string; description?: string }
+const { title, description = site.intro.en } = Astro.props;
+const fullTitle = title ? `${title} | ${site.name} Lab` : `${site.name} | ${site.fullName.en}`;
+---
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={url('/favicon.ico')} sizes="any" />
+    <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
+    <!-- Apply the saved language and theme before the page paints. Default: English, light. -->
+    <script is:inline>
+      try {
+        const d = document.documentElement;
+        const l = localStorage.getItem('pascal-lang');
+        const t = localStorage.getItem('pascal-theme');
+        if (l === 'en' || l === 'ko') { d.dataset.lang = l; d.lang = l; }
+        if (t === 'light' || t === 'dark') d.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main"><slot /></main>
+    <Footer />
+    <script>
+      const d = document.documentElement;
+      const save = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch (e) {} };
+      const sync = () => {
+        document.querySelectorAll<HTMLButtonElement>('[data-set-lang]').forEach((b) =>
+          b.setAttribute('aria-pressed', String(b.dataset.setLang === d.dataset.lang)));
+        const dark = d.dataset.theme === 'dark';
+        const ko = d.dataset.lang === 'ko';
+        document.querySelector('[data-toggle-theme]')?.setAttribute('aria-label',
+          dark ? (ko ? '밝은 화면으로 전환' : 'Switch to light mode') : (ko ? '어두운 화면으로 전환' : 'Switch to dark mode'));
+      };
+      document.querySelectorAll<HTMLButtonElement>('[data-set-lang]').forEach((b) =>
+        b.addEventListener('click', () => {
+          const l = b.dataset.setLang!;
+          d.dataset.lang = l; d.lang = l; save('pascal-lang', l); sync();
+        }));
+      document.querySelector('[data-toggle-theme]')?.addEventListener('click', () => {
+        const t = d.dataset.theme === 'dark' ? 'light' : 'dark';
+        d.dataset.theme = t; save('pascal-theme', t); sync();
+      });
+      // Members drop-down: opens on hover (desktop) and on click/tap; Escape or an outside click closes it.
+      const dd = document.querySelector('.dd');
+      const btn = dd?.querySelector('button');
+      const setOpen = (o: boolean) => { dd?.classList.toggle('open', o); btn?.setAttribute('aria-expanded', String(o)); };
+      btn?.addEventListener('click', () => setOpen(!dd!.classList.contains('open')));
+      document.addEventListener('click', (e) => { if (dd && !dd.contains(e.target as Node)) setOpen(false); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+      dd?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+      sync();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+---
+import Lockup from './Lockup.astro';
+import T from './T.astro';
+import { url } from '../lib/util';
+const path = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '').replace(/\/$/, '') || '/';
+const cur = (p: string) => (path === p ? 'page' : undefined);
+---
+<header class="wrap site-header">
+  <div class="brand"><Lockup link /></div>
+  <nav class="nav" aria-label="Main">
+    <a href={url('/research/')} aria-current={cur('/research')}><T en="Research" ko="연구" /></a>
+    <div class:list={['dd', { cur: path === '/members' }]}>
+      <button type="button" aria-expanded="false" aria-controls="members-menu">
+        <T en="Members" ko="구성원" />
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" /></svg>
+      </button>
+      <div class="menu" id="members-menu">
+        <a href={url('/members/#professor')}><T en="Professor" ko="교수" /></a>
+        <a href={url('/members/#students')}><T en="Students" ko="학생" /></a>
+      </div>
+    </div>
+    <a href={url('/publications/')} aria-current={cur('/publications')}><T en="Publications" ko="논문" /></a>
+    <a href={url('/join/')} aria-current={cur('/join')}><T en="Join us" ko="모집 안내" /></a>
+  </nav>
+  <div class="controls">
+    <div class="lang-switch" role="group" aria-label="Language / 언어">
+      <button type="button" data-set-lang="en" aria-label="English">EN</button>
+      <button type="button" data-set-lang="ko" aria-label="한국어" lang="ko">KO</button>
+    </div>
+    <button type="button" class="theme-btn" data-toggle-theme aria-label="Switch light or dark mode">
+      <svg class="i-moon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5A7 7 0 1 0 16.5 12.2Z" /></svg>
+      <svg class="i-sun" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="3.6" /><path d="M10 1.5V3.5M10 16.5V18.5M1.5 10H3.5M16.5 10H18.5M4 4L5.4 5.4M14.6 14.6L16 16M4 16L5.4 14.6M14.6 5.4L16 4" /></svg>
+    </button>
+  </div>
+</header>

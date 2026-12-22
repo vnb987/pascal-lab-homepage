@@ -1,0 +1,13 @@
+---
+import { boldMembers, url } from '../lib/util';
+import members from '../data/members.json';
+interface Props { p: { venue: string; title: string; authors: string; url: string | null; figure?: string | null }; figure?: boolean }
+const { p, figure = false } = Astro.props;
+const names = [members.professor.name.en, ...members.students.map((s: { name: { en: string } }) => s.name.en)];
+---
+<article class="paper">
+  {figure && p.figure && <img class="fig" src={url(p.figure)} alt="" loading="lazy" />}
+  <p class="venue">{p.venue}</p>
+  <h3>{p.url ? <a href={p.url}>{p.title}</a> : p.title}</h3>
+  <p class="authors" set:html={boldMembers(p.authors, names)} />
+</article>

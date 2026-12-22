@@ -1,0 +1,17 @@
+---
+// Mark + "Pascal" + full name. The mark's top lines up with the top of "Pascal"
+// and its bottom with the baseline of the full name (see .lockup in global.css).
+import Mark from './Mark.astro';
+import site from '../data/site.json';
+import { url } from '../lib/util';
+interface Props { link?: boolean }
+const { link = false } = Astro.props;
+const Tag = link ? 'a' : 'div';
+---
+<Tag class="lockup" href={link ? url('/') : undefined} aria-label={link ? `${site.name} home` : undefined}>
+  <Mark class="mk" />
+  <span class="lk-text">
+    <span class="lk-name">{site.name}</span>
+    <span class="lk-full">{site.fullName.en}</span>
+  </span>
+</Tag>

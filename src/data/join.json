@@ -1,0 +1,23 @@
+{
+  "lead": {
+    "en": "We are looking for students who want to build faster computer systems, from GPU kernels to accelerator chips.",
+    "ko": "GPU 커널부터 가속기 칩까지, 더 빠른 컴퓨터 시스템을 직접 만들어 보고 싶은 학생을 찾습니다."
+  },
+  "undergrad": {
+    "whenToApply": { "en": "First week of December. To apply at other times, email {email}.", "ko": "12월 첫째 주. 그 외 기간에 지원하려면 {email}으로 연락해 주세요." },
+    "period": { "en": "Summer and winter breaks", "ko": "여름·겨울 방학" },
+    "skills": [
+      { "en": "Programming experience in C++ and CUDA", "ko": "C++, CUDA 프로그래밍 경험" },
+      { "en": "Basic linear algebra", "ko": "기초 선형대수 지식" },
+      { "en": "Knowledge of computer architecture", "ko": "컴퓨터 구조 관련 지식" }
+    ]
+  },
+  "graduate": {
+    "whenToApply": { "en": "Admission follows our university's graduate admission schedule.", "ko": "입학 시기는 본교 대학원 모집 일정을 따릅니다." },
+    "note": { "en": "Please contact us before you apply. We would like to talk with you about your interests in advance.", "ko": "지원 전에 꼭 미리 연락해 주세요. 관심 분야에 대해 먼저 이야기를 나누고 싶습니다." }
+  },
+  "apply": {
+    "text": { "en": "Email {email} with your undergraduate transcript attached. In your email, tell us which research areas you would like to work on.", "ko": "{email}으로 학부 성적표를 첨부해 메일을 보내 주세요. 메일에는 연구하고 싶은 관심 분야를 꼭 적어 주세요." },
+    "note": { "en": "The same applies to undergraduate interns and graduate applicants.", "ko": "학부연구생과 대학원 지원 모두 같습니다." }
+  }
+}

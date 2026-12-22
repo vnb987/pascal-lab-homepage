@@ -1,0 +1,37 @@
+{
+  "professor": {
+    "name": { "en": "Sangpyo Kim", "ko": "김상표" },
+    "title": { "en": "Assistant Professor", "ko": "조교수" },
+    "photo": null,
+    "links": [
+      { "label": { "en": "Personal website", "ko": "개인 홈페이지" }, "url": "https://vnb987.github.io/homepage/" },
+      { "label": { "en": "Google Scholar", "ko": "Google Scholar" }, "url": "https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" },
+      { "label": { "en": "GitHub", "ko": "GitHub" }, "url": "https://github.com/vnb987" }
+    ],
+    "bio": {
+      "en": "Sangpyo Kim is an Assistant Professor in the {department} at the {school}. He received his Ph.D. in Intelligence and Information (2025) from Seoul National University under the supervision of Prof. Jung Ho Ahn, and his B.S. in Electrical and Computer Engineering (2019) from Seoul National University. Before joining the {school}, he was a Software Engineer at CryptoLab, where he led GPU optimization of the HEaaN2 homomorphic encryption library.",
+      "ko": "김상표 교수는 {school} {department} 조교수입니다. 서울대학교 지능정보융합학과에서 안정호 교수의 지도로 박사 학위(2025)를, 서울대학교 전기정보공학부에서 학사 학위(2019)를 받았습니다. {school}에 오기 전에는 크립토랩에서 소프트웨어 엔지니어로 일하며 동형암호 라이브러리 HEaaN2의 GPU 최적화를 이끌었습니다."
+    },
+    "interests": [
+      { "en": "Computer architecture and accelerator design", "ko": "컴퓨터 구조와 가속기 설계" },
+      { "en": "GPU acceleration", "ko": "GPU 가속" },
+      { "en": "Homomorphic encryption", "ko": "동형암호" },
+      { "en": "Privacy-preserving computing", "ko": "프라이버시 보호 컴퓨팅" }
+    ],
+    "services": [
+      { "en": "Publication Chair, ISPASS 2026", "ko": "ISPASS 2026 출판위원장" },
+      { "en": "Reviewer, IEEE TCAD", "ko": "IEEE TCAD 심사위원" },
+      { "en": "Reviewer, IEEE CAL", "ko": "IEEE CAL 심사위원" }
+    ],
+    "awards": [
+      { "en": "Finalist, Intel Hardware Security Academic Awards, 2024 (for BTS)", "ko": "Intel Hardware Security Academic Awards 결선 진출, 2024 (BTS 논문)" }
+    ],
+    "career": [
+      { "period": "2026 –", "en": "Assistant Professor, University of Seoul", "ko": "서울시립대학교 조교수" },
+      { "period": "2025 – 2026", "en": "Software Engineer, CryptoLab Inc.", "ko": "크립토랩, 소프트웨어 엔지니어" },
+      { "period": "2019 – 2025", "en": "Ph.D. in Intelligence and Information, Seoul National University", "ko": "서울대학교 지능정보융합학과 박사" },
+      { "period": "2013 – 2019", "en": "B.S. in Electrical and Computer Engineering, Seoul National University", "ko": "서울대학교 전기정보공학부 학사" }
+    ]
+  },
+  "students": []
+}

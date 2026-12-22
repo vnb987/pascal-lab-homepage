@@ -1,0 +1,12 @@
+---
+// The Pascal mark: one block that splits into 2, then 4 (logo option D).
+interface Props { class?: string; size?: number }
+const { class: cls, size } = Astro.props;
+const rows = [1, 2, 4].map((n, i) => {
+  const w = (96 - 6 * (n - 1)) / n;
+  return Array.from({ length: n }, (_, k) => ({ x: k * (w + 6), y: i * 34, w }));
+}).flat();
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 96 96" fill="currentColor" aria-hidden="true">
+  {rows.map((r) => <rect x={r.x} y={r.y} width={r.w} height="28" />)}
+</svg>

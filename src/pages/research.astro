@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import Section from '../components/Section.astro';
+import PageHero from '../components/PageHero.astro';
+import research from '../data/research.json';
+---
+<Base title="Research">
+  <PageHero en="Research" ko="연구" leadEn={research.lead.en} leadKo={research.lead.ko} />
+  <Section id="areas" en="Research areas" ko="연구 분야">
+    <div class="grid">
+      {research.areas.map((r) => <div class="area"><h3><T t={r.title} /></h3><p class="muted"><T t={r.text} /></p></div>)}
+    </div>
+  </Section>
+  <Section id="approach" en="Our approach" ko="연구 방식">
+    <div class="grid" style="gap: 24px">
+      {research.approach.map((r) => <div class="box"><h3><T t={r.title} /></h3><p class="muted"><T t={r.text} /></p></div>)}
+    </div>
+  </Section>
+  <div class="end-space" />
+</Base>

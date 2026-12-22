@@ -1,0 +1,16 @@
+{
+  "lead": {
+    "en": "We study how to make demanding workloads run fast and efficiently, from the algorithm down to the chip.",
+    "ko": "까다로운 연산을 알고리즘부터 칩까지 함께 바라보며 빠르고 효율적으로 실행하는 방법을 연구합니다."
+  },
+  "areas": [
+    { "title": { "en": "Computer Architecture", "ko": "컴퓨터 구조" }, "text": { "en": "We profile workloads on conventional hardware, find what limits them, and design application-specific accelerators around memory access.", "ko": "기존 하드웨어에서 연산을 분석해 병목을 찾고, 메모리 접근을 중심으로 응용 특화 가속기를 설계합니다." } },
+    { "title": { "en": "Homomorphic Encryption", "ko": "동형암호" }, "text": { "en": "We accelerate computation on encrypted data with GPUs and custom chips, including the BTS, ARK and SHARP accelerators.", "ko": "암호화된 데이터를 그대로 연산하는 동형암호를 GPU와 전용 칩으로 가속합니다. BTS, ARK, SHARP 가속기가 대표적입니다." } },
+    { "title": { "en": "Privacy-Preserving Computing", "ko": "프라이버시 보호 컴퓨팅" }, "text": { "en": "We co-design hardware and software for private machine learning and private information retrieval at practical speeds.", "ko": "개인정보를 보호하는 기계학습과 비공개 정보 검색(PIR)을 실용적인 속도로 구현하도록 하드웨어와 소프트웨어를 함께 설계합니다." } },
+    { "title": { "en": "GPU Acceleration", "ko": "GPU 가속" }, "text": { "en": "We tune cryptographic workloads to modern GPU microarchitectures, with a focus on reducing memory traffic.", "ko": "최신 GPU의 내부 구조에 맞춰 암호 연산을 최적화하며, 특히 메모리 이동량을 줄이는 데 집중합니다." } }
+  ],
+  "approach": [
+    { "title": { "en": "Hardware for algorithms", "ko": "알고리즘을 위한 하드웨어" }, "text": { "en": "We profile algorithmic workloads to find their bottlenecks, then design accelerator architectures and GPU optimizations around what the computation actually needs.", "ko": "알고리즘 연산을 분석해 병목을 찾고, 연산의 특성에 맞춘 가속기 구조와 GPU 최적화를 설계합니다." } },
+    { "title": { "en": "Algorithms for hardware", "ko": "하드웨어를 위한 알고리즘" }, "text": { "en": "We use what we learn about the hardware to reshape the algorithms themselves: changing data layouts, reordering operations and shrinking memory footprints.", "ko": "하드웨어에서 얻은 이해를 바탕으로 알고리즘 자체를 바꿉니다. 데이터 배치를 바꾸고, 연산 순서를 조정하고, 메모리 사용량을 줄입니다." } }
+  ]
+}

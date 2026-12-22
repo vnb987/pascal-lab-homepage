@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import Section from '../components/Section.astro';
+import PageHero from '../components/PageHero.astro';
+import join from '../data/join.json';
+import site from '../data/site.json';
+const u = join.undergrad, g = join.graduate;
+---
+<Base title="Join us">
+  <PageHero en="Join us" ko="모집 안내" leadEn={join.lead.en} leadKo={join.lead.ko} />
+  <Section id="positions" en="Open positions" ko="모집 분야">
+    <div class="grid" style="gap: 24px">
+      <div class="box">
+        <h3><T en="Undergraduate research interns" ko="학부연구생" /></h3>
+        <dl class="dl">
+          <div><dt><T en="When to apply" ko="지원 시기" /></dt><dd><T t={u.whenToApply} md /></dd></div>
+          <div><dt><T en="Activity period" ko="활동 기간" /></dt><dd><T t={u.period} /></dd></div>
+        </dl>
+        <p style="font-weight: 600; margin-bottom: 8px"><T en="We look for students with" ko="이런 학생을 찾습니다" /></p>
+        <ul class="list">{u.skills.map((s) => <li><T t={s} /></li>)}</ul>
+      </div>
+      <div class="box">
+        <h3><T en="M.S. and Ph.D. students" ko="석사·박사과정" /></h3>
+        <dl class="dl">
+          <div><dt><T en="When to apply" ko="지원 시기" /></dt><dd><T t={g.whenToApply} md /></dd></div>
+        </dl>
+        <p class="callout"><T t={g.note} /></p>
+      </div>
+    </div>
+  </Section>
+  <Section id="apply" en="How to apply" ko="지원 방법">
+    <p class="apply"><T t={join.apply.text} md /></p>
+    <p class="muted" style="margin-top: 12px"><T t={join.apply.note} /></p>
+  </Section>
+  <Section id="location" en="Location" ko="위치">
+    <p><T t={site.address} /></p>
+  </Section>
+  <div class="end-space" />
+</Base>
